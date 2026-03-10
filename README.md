@@ -1,16 +1,47 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Yuri Lima
 
-<!--
-**FLyuri/FLyuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Ciência da Computação  
+🚀 Interessado em tecnologia, programação e desenvolvimento de software  
+📚 Sempre aprendendo novas ferramentas e linguagens  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 Sobre mim
+
+Tenho 22 anos e atualmente curso Ciência da Computação.
+
+Estou em busca de oportunidades de estágio ou emprego para desenvolver minhas habilidades profissionais e aplicar na prática os conhecimentos adquiridos na graduação.
+
+Tenho interesse na área de tecnologia, mas também estou aberto a outras oportunidades que contribuam para meu crescimento profissional.
+
+Minha última experiência profissional foi na empresa Datamétrica, onde trabalhei por **1 ano e 5 meses** como atendente de telemarketing, desenvolvendo habilidades como:
+
+• comunicação  
+• resolução de problemas  
+• atendimento ao cliente  
+• trabalho em equipe  
+
+---
+
+## 🚀 Tecnologias em aprendizado
+
+💻 Python  
+💻 JavaScript  
+💻 HTML  
+💻 CSS  
+💻 Git & GitHub  
+
+---
+
+## 📊 Estatísticas do GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=dark)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSUARIO&layout=compact&theme=dark)
+
+---
+
+## 📫 Contato
+
+LinkedIn: https://www.linkedin.com  
+GitHub: https://github.com/FLyuri
